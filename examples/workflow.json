@@ -1,0 +1,1 @@
+{"tasks":[{"id":"inspect","handler":"inspect"},{"id":"test","handler":"run_tests","depends_on":["inspect"],"requires_approval":true}]}
